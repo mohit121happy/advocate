@@ -1,0 +1,29 @@
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  document.body.classList.toggle('menu-open', isOpen);
+});
+
+document.querySelectorAll('.nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    document.body.classList.remove('menu-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const form = document.getElementById('consultation-form');
+const formNote = document.getElementById('form-note');
+
+form.addEventListener('submit', event => {
+  event.preventEvent();
+  formNote.textContent = 'Thank you. This demo form is ready to connect to your email or a form service.';
+  formNote.style.color = '#4a7153';
+  form.reset();
+});
