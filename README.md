@@ -3,7 +3,7 @@
 **Lawyer & Law Firm**
 
 - Advocate Akash Singhai & Associates
-- High Court
+- High Court, Jabalpur (MP)
 - Legal Awareness | Practical Legal Updates
 - Phone: 8109999044
-- Email: AKASHJ36@gmail.com
+- Email: akashj36@gmail.com
