@@ -1,10 +1,14 @@
-# Akash Singhai Associates
+# Advocate Akash Singhai & Associates
 
-A simple, responsive static website for Akash Singhai Associates.
+**Lawyer & Law Firm**
 
-## Preview
+- Advocate Akash Singhai & Associates
+- High Court | Supreme Court of India
+- Legal Awareness | Practical Legal Updates
+- Phone: 8109999044
+- Email: AKASHJ36@gmail.com
 
-Open `index.html` in a browser, or enable GitHub Pages for this repository.
+A simple, responsive static website. Open `index.html` to preview it locally.
 
 ## GitHub Pages
 
@@ -12,5 +16,3 @@ Open `index.html` in a browser, or enable GitHub Pages for this repository.
 2. Under **Build and deployment**, select **Deploy from a branch**.
 3. Choose `main` and `/ (root)`.
 4. Save.
-
-Before publishing, replace the placeholder office and contact details in `index.html`.

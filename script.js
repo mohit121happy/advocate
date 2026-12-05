@@ -22,8 +22,19 @@ const form = document.getElementById('consultation-form');
 const formNote = document.getElementById('form-note');
 
 form.addEventListener('submit', event => {
-  event.preventEvent();
-  formNote.textContent = 'Thank you. This demo form is ready to connect to your email or a form service.';
+  event.preventDefault();
+  const data = new FormData(form);
+  const subject = encodeURIComponent('Consultation request');
+  const body = encodeURIComponent([
+    'Name: ' + data.get('name'),
+    'Phone: ' + data.get('phone'),
+    'Email: ' + data.get('email'),
+    'Legal matter: ' + data.get('matter'),
+    '',
+    'Brief overview:',
+    data.get('message')
+  ].join('\n'));
+  formNote.textContent = 'Opening your email application…';
   formNote.style.color = '#4a7153';
-  form.reset();
+  window.location.href = 'mailto:AKASHJ36@gmail.com?subject=' + subject + '&body=' + body;
 });
