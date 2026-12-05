@@ -36,5 +36,5 @@ form.addEventListener('submit', event => {
   ].join('\n'));
   formNote.textContent = 'Opening your email application…';
   formNote.style.color = '#4a7153';
-  window.location.href = 'mailto:AKASHJ36@gmail.com?subject=' + subject + '&body=' + body;
+  window.location.href = 'mailto:mohit121happy@gmail.com?subject=' + subject + '&body=' + body;
 });
